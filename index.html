@@ -1,0 +1,678 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Alvarez Roofing and Gutters Solution (name TO CONFIRM) | Princeton, TX sample site</title>
+  <meta name="robots" content="noindex">
+  <meta name="description" content="Sample one-page website for review only. Business name, phone, logo, and photos are placeholders.">
+  <style>
+    :root {
+      --ink: #172033;
+      --slate: #243447;
+      --copper: #b85c2a;
+      --copper-dark: #8a4018;
+      --cream: #f6f1e8;
+      --sand: #ebe3d3;
+      --card: #fffdf8;
+      --line: #d8cfc0;
+      --muted: #5b6470;
+      --good: #215745;
+      --shadow: 0 10px 30px rgba(23, 32, 51, 0.08);
+      --radius: 18px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+      color: var(--ink);
+      background: var(--cream);
+      line-height: 1.5;
+      padding-bottom: 84px;
+    }
+    a { color: var(--copper-dark); }
+    .wrap { width: min(1120px, calc(100% - 32px)); margin: 0 auto; }
+    .banner {
+      background: #5a3a16;
+      color: #fff8ee;
+      text-align: center;
+      font-size: 0.92rem;
+      padding: 8px 16px;
+    }
+    header {
+      background: rgba(246, 241, 232, 0.94);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--line);
+      position: sticky;
+      top: 0;
+      z-index: 20;
+    }
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 12px 0;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: inherit;
+      min-width: 0;
+    }
+    .logo-ph {
+      width: 52px;
+      height: 52px;
+      flex: 0 0 52px;
+      border: 2px dashed #9a7b5a;
+      border-radius: 14px;
+      background: var(--sand);
+      display: grid;
+      place-items: center;
+      text-align: center;
+      font-size: 0.62rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      color: var(--muted);
+      line-height: 1.15;
+    }
+    .brand h1 {
+      margin: 0;
+      font-size: 1.02rem;
+      line-height: 1.2;
+      font-family: Georgia, "Times New Roman", serif;
+    }
+    .name-flag {
+      display: inline-block;
+      margin-top: 3px;
+      font-family: "Segoe UI", sans-serif;
+      font-size: 0.68rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--copper-dark);
+    }
+    nav ul {
+      display: flex;
+      gap: 14px;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      font-size: 0.9rem;
+    }
+    nav a { color: var(--slate); text-decoration: none; font-weight: 600; }
+    nav a:hover { color: var(--copper-dark); }
+    .nav-tools { display: flex; align-items: center; gap: 10px; }
+    .lang {
+      display: inline-flex;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      overflow: hidden;
+      background: #fff;
+    }
+    .lang button {
+      border: 0;
+      background: transparent;
+      padding: 6px 11px;
+      cursor: pointer;
+      font-weight: 700;
+      font-size: 0.78rem;
+      color: var(--muted);
+    }
+    .lang button[aria-pressed="true"] {
+      background: var(--slate);
+      color: #fff;
+    }
+    .hero { padding: 36px 0 16px; }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 28px;
+      align-items: stretch;
+    }
+    .eyebrow {
+      display: inline-block;
+      background: var(--sand);
+      color: var(--copper-dark);
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 5px 10px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+    .hero h2 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(2rem, 4.4vw, 3.15rem);
+      line-height: 1.12;
+      margin: 0 0 14px;
+    }
+    .hero p.lead { font-size: 1.12rem; color: var(--muted); margin: 0 0 20px; max-width: 38rem; }
+    .actions { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      text-decoration: none;
+      border: 0;
+      border-radius: 999px;
+      padding: 14px 22px;
+      font-weight: 700;
+      font-size: 1.02rem;
+      cursor: pointer;
+    }
+    .btn-call {
+      background: var(--copper);
+      color: #fff;
+      box-shadow: 0 8px 18px rgba(184, 92, 42, 0.28);
+    }
+    .btn-call:hover { background: var(--copper-dark); }
+    .btn-secondary {
+      background: #fff;
+      color: var(--ink);
+      border: 1px solid var(--line);
+    }
+    .phone-note { margin: 10px 0 0; font-size: 0.85rem; color: var(--muted); }
+    .path {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      margin-top: 22px;
+    }
+    .path-step {
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 12px 14px;
+    }
+    .path-step strong {
+      display: block;
+      font-size: 0.78rem;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--copper-dark);
+      margin-bottom: 4px;
+    }
+    .path-step span { font-size: 0.92rem; color: var(--slate); }
+    .hero-photo {
+      background: linear-gradient(165deg, #3d4d5e 0%, #1d2a38 70%);
+      border-radius: 24px;
+      min-height: 360px;
+      display: grid;
+      place-items: center;
+      color: #e8e0d4;
+      text-align: center;
+      padding: 24px;
+      position: relative;
+      overflow: hidden;
+    }
+    .hero-photo:before {
+      content: "";
+      position: absolute;
+      inset: 18px;
+      border: 2px dashed rgba(232, 224, 212, 0.35);
+      border-radius: 16px;
+    }
+    .hero-photo span { position: relative; max-width: 16rem; font-weight: 600; }
+    section { padding: 28px 0; }
+    .section-head { margin-bottom: 18px; }
+    .section-head h3 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 1.85rem;
+      margin: 0 0 6px;
+    }
+    .section-head p { margin: 0; color: var(--muted); }
+    .google-grid {
+      display: grid;
+      grid-template-columns: 1.05fr 0.95fr;
+      gap: 16px;
+    }
+    .maps-ph, .listing-card {
+      background: var(--card);
+      border: 1px dashed #b7a48b;
+      border-radius: var(--radius);
+      padding: 18px;
+      box-shadow: var(--shadow);
+    }
+    .maps-ph {
+      min-height: 280px;
+      display: grid;
+      place-items: center;
+      text-align: center;
+      background:
+        linear-gradient(180deg, rgba(255,253,248,0.15), rgba(255,253,248,0.9)),
+        repeating-linear-gradient(0deg, #e4eee6, #e4eee6 28px, #edf3ee 28px, #edf3ee 29px),
+        repeating-linear-gradient(90deg, #e4eee6, #e4eee6 28px, #edf3ee 28px, #edf3ee 29px);
+      font-weight: 700;
+      color: var(--muted);
+    }
+    .listing-card h4 { margin: 0 0 6px; font-size: 1.15rem; }
+    .listing-meta { margin: 0 0 12px; color: var(--muted); font-size: 0.95rem; }
+    .stars-ph {
+      display: flex;
+      gap: 4px;
+      margin: 0 0 12px;
+      color: #c7b7a1;
+      letter-spacing: 2px;
+      font-size: 1.2rem;
+    }
+    .cards, .reviews { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+    .reviews { grid-template-columns: repeat(3, 1fr); }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 18px 16px 16px;
+      box-shadow: var(--shadow);
+    }
+    .icon-ph {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      background: var(--sand);
+      display: grid;
+      place-items: center;
+      margin-bottom: 10px;
+      font-size: 1.2rem;
+    }
+    .card h4 { margin: 0 0 6px; font-size: 1.1rem; }
+    .card p { margin: 0; color: var(--muted); font-size: 0.95rem; }
+    .gallery { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+    .pair { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
+    .pair-grid { display: grid; grid-template-columns: 1fr 1fr; }
+    .ph-photo {
+      min-height: 150px;
+      background: repeating-linear-gradient(45deg, #e6ddd0, #e6ddd0 12px, #efe8db 12px, #efe8db 24px);
+      display: grid;
+      place-items: center;
+      text-align: center;
+      padding: 10px;
+      color: var(--muted);
+      font-size: 0.82rem;
+      font-weight: 700;
+    }
+    .ph-photo.after {
+      background: repeating-linear-gradient(-45deg, #dce8df, #dce8df 12px, #e7f0e9 12px, #e7f0e9 24px);
+    }
+    .pair figcaption { padding: 10px 12px 12px; font-size: 0.86rem; color: var(--muted); }
+    .review {
+      background: var(--card);
+      border: 1px dashed #b7a48b;
+      border-radius: var(--radius);
+      padding: 16px;
+    }
+    .review .tag, .tag {
+      display: inline-block;
+      background: #f3e3c8;
+      color: #6a3e12;
+      font-size: 0.72rem;
+      font-weight: 800;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      padding: 3px 8px;
+      border-radius: 999px;
+      margin-bottom: 8px;
+    }
+    .review p { margin: 0; color: var(--muted); }
+    .areas { display: flex; flex-wrap: wrap; gap: 8px; }
+    .chip {
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      padding: 7px 12px;
+      font-size: 0.92rem;
+    }
+    .chip.confirm { border-style: dashed; color: var(--muted); }
+    .estimate {
+      background: var(--slate);
+      color: #f6f1e8;
+      border-radius: 28px;
+      padding: 28px;
+    }
+    .estimate h3, .estimate p { color: inherit; }
+    .estimate p { opacity: 0.88; }
+    form { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 8px; }
+    form label { display: flex; flex-direction: column; gap: 5px; font-size: 0.88rem; font-weight: 600; }
+    form .full { grid-column: 1 / -1; }
+    input, select, textarea {
+      border: 1px solid #4a5b70;
+      background: #13202e;
+      color: #fff;
+      border-radius: 10px;
+      padding: 10px 12px;
+      font: inherit;
+    }
+    textarea { min-height: 100px; resize: vertical; }
+    .form-note {
+      grid-column: 1 / -1;
+      background: #31543f;
+      border-radius: 12px;
+      padding: 10px 12px;
+      font-size: 0.9rem;
+      display: none;
+    }
+    .form-note.show { display: block; }
+    .sticky-cta {
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      z-index: 30;
+      background: #172033;
+      color: #fff;
+      padding: 10px 16px;
+      display: flex;
+      gap: 10px;
+      justify-content: center;
+      box-shadow: 0 -8px 24px rgba(0,0,0,0.18);
+    }
+    .sticky-cta .btn { flex: 1 1 160px; max-width: 280px; padding: 12px 16px; }
+    footer { padding: 28px 0 28px; color: var(--muted); font-size: 0.9rem; }
+    footer strong { color: var(--ink); }
+    @media (max-width: 900px) {
+      .hero-grid, .cards, .gallery, .reviews, form, .google-grid, .path { grid-template-columns: 1fr 1fr; }
+      nav ul { display: none; }
+    }
+    @media (max-width: 640px) {
+      .hero-grid, .cards, .gallery, .reviews, form, .google-grid, .path { grid-template-columns: 1fr; }
+      .hero-photo { min-height: 220px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="banner" data-en="Sample website for review only. Not a live site. Business name, phone, logo, and photos are placeholders." data-es="Sitio de muestra solo para revisión. No es un sitio en vivo. El nombre del negocio, el teléfono, el logo y las fotos son marcadores de posición.">Sample website for review only. Not a live site. Business name, phone, logo, and photos are placeholders.</div>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="#top">
+        <div class="logo-ph" data-en="LOGO TO CONFIRM" data-es="LOGO POR CONFIRMAR">LOGO TO CONFIRM</div>
+        <div>
+          <h1>Alvarez Roofing and Gutters Solution</h1>
+          <span class="name-flag" data-en="Business name TO CONFIRM" data-es="Nombre del negocio POR CONFIRMAR">Business name TO CONFIRM</span>
+        </div>
+      </a>
+      <nav>
+        <ul>
+          <li><a href="#google" data-en="Get found on Google" data-es="Aparecer en Google">Get found on Google</a></li>
+          <li><a href="#services" data-en="Services" data-es="Servicios">Services</a></li>
+          <li><a href="#work" data-en="Our work" data-es="Trabajos">Our work</a></li>
+          <li><a href="#estimate" data-en="Free estimate" data-es="Estimado gratis">Free estimate</a></li>
+        </ul>
+      </nav>
+      <div class="nav-tools">
+        <div class="lang" role="group" aria-label="Language">
+          <button type="button" id="lang-en" aria-pressed="true">EN</button>
+          <button type="button" id="lang-es" aria-pressed="false">ES</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <span class="eyebrow" data-en="Princeton, Texas · English and Spanish" data-es="Princeton, Texas · Inglés y español">Princeton, Texas · English and Spanish</span>
+          <h2 data-en="Need a roof or gutter repair? Call now for a free estimate." data-es="¿Necesita reparar el techo o las canaletas? Llame ahora para un estimado gratis.">Need a roof or gutter repair? Call now for a free estimate.</h2>
+          <p class="lead" data-en="One tap to call. One short form to request an estimate. This sample site is built so a Princeton homeowner can reach you in English or Spanish, then find you again on Google." data-es="Un toque para llamar. Un formulario corto para pedir un estimado. Esta muestra está hecha para que un vecino de Princeton pueda comunicarse en inglés o en español, y luego volver a encontrarlo en Google.">One tap to call. One short form to request an estimate. This sample site is built so a Princeton homeowner can reach you in English or Spanish, then find you again on Google.</p>
+          <div class="actions">
+            <a class="btn btn-call" href="#estimate" id="call-btn">
+              <span data-en="Call now" data-es="Llamar ahora">Call now</span>
+              <span aria-hidden="true">·</span>
+              <span data-en="PHONE TO CONFIRM" data-es="TELÉFONO POR CONFIRMAR">PHONE TO CONFIRM</span>
+            </a>
+            <a class="btn btn-secondary" href="#estimate" data-en="Request a free estimate" data-es="Pedir un estimado gratis">Request a free estimate</a>
+          </div>
+          <p class="phone-note" data-en="The call button is a placeholder until a real phone number is confirmed. It will not reach the business yet." data-es="El botón de llamada es un marcador de posición hasta confirmar un teléfono real. Todavía no se comunica con el negocio.">The call button is a placeholder until a real phone number is confirmed. It will not reach the business yet.</p>
+          <div class="path" aria-label="How to get an estimate">
+            <div class="path-step">
+              <strong data-en="Step 1" data-es="Paso 1">Step 1</strong>
+              <span data-en="Call or send the estimate form." data-es="Llame o envíe el formulario de estimado.">Call or send the estimate form.</span>
+            </div>
+            <div class="path-step">
+              <strong data-en="Step 2" data-es="Paso 2">Step 2</strong>
+              <span data-en="We look at the roof or gutters with you." data-es="Revisamos el techo o las canaletas con usted.">We look at the roof or gutters with you.</span>
+            </div>
+            <div class="path-step">
+              <strong data-en="Step 3" data-es="Paso 3">Step 3</strong>
+              <span data-en="You get a simple written estimate." data-es="Recibe un estimado sencillo por escrito.">You get a simple written estimate.</span>
+            </div>
+          </div>
+        </div>
+        <div class="hero-photo">
+          <span data-en="Photo placeholder. A real job photo from Princeton can go here once the owner provides it and has permission to use it." data-es="Espacio para foto. Aquí puede ir una foto real de un trabajo en Princeton cuando el dueño la entregue y tenga permiso para usarla.">Photo placeholder. A real job photo from Princeton can go here once the owner provides it and has permission to use it.</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="google">
+      <div class="wrap">
+        <div class="section-head">
+          <h3 data-en="Get found on Google" data-es="Aparecer en Google">Get found on Google</h3>
+          <p data-en="When a homeowner searches for a roofer in Princeton, they should see this business on Google and Maps, with a way to call and a way to read real reviews. The listing, map, and reviews below are placeholders until a Google Business Profile is set up and real customers agree to share their names and comments." data-es="Cuando un dueño de casa busca un techador en Princeton, debería ver este negocio en Google y en Maps, con un botón para llamar y opiniones reales. La ficha, el mapa y las opiniones de abajo son marcadores de posición hasta que se cree el perfil de Google y clientes reales acepten compartir su nombre y comentario.">When a homeowner searches for a roofer in Princeton, they should see this business on Google and Maps, with a way to call and a way to read real reviews. The listing, map, and reviews below are placeholders until a Google Business Profile is set up and real customers agree to share their names and comments.</p>
+        </div>
+        <div class="google-grid">
+          <div class="maps-ph" data-en="Google Maps placeholder. A live map pin will go here after the Google Business Profile is created and confirmed." data-es="Marcador de Google Maps. Aquí irá el pin del mapa cuando se cree y se confirme el perfil de Google.">Google Maps placeholder. A live map pin will go here after the Google Business Profile is created and confirmed.</div>
+          <div class="listing-card">
+            <span class="tag" data-en="Google listing placeholder" data-es="Ficha de Google (marcador)">Google listing placeholder</span>
+            <h4>Alvarez Roofing and Gutters Solution</h4>
+            <p class="name-flag" data-en="Business name TO CONFIRM" data-es="Nombre del negocio POR CONFIRMAR">Business name TO CONFIRM</p>
+            <p class="listing-meta" data-en="Princeton, TX · Roofing and gutters · PHONE TO CONFIRM" data-es="Princeton, TX · Techos y canaletas · TELÉFONO POR CONFIRMAR">Princeton, TX · Roofing and gutters · PHONE TO CONFIRM</p>
+            <div class="stars-ph" aria-hidden="true">☆ ☆ ☆ ☆ ☆</div>
+            <p class="listing-meta" data-en="No Google reviews are shown here yet. Reviews will be added only after real customers agree in writing." data-es="Todavía no hay opiniones de Google aquí. Se agregarán solo cuando clientes reales lo autoricen por escrito.">No Google reviews are shown here yet. Reviews will be added only after real customers agree in writing.</p>
+            <div class="actions">
+              <a class="btn btn-call" href="#estimate" data-en="Call from Google (placeholder)" data-es="Llamar desde Google (marcador)">Call from Google (placeholder)</a>
+              <a class="btn btn-secondary" href="#estimate" data-en="Request an estimate" data-es="Pedir un estimado">Request an estimate</a>
+            </div>
+          </div>
+        </div>
+        <div class="section-head" style="margin-top:22px;">
+          <h3 data-en="Reviews" data-es="Opiniones">Reviews</h3>
+          <p data-en="These are empty placeholders. No names or quotes have been invented. After a job, the plan is to ask the homeowner, in a simple follow-up, if they will leave an honest Google review." data-es="Estos son espacios vacíos. No se han inventado nombres ni citas. Después de un trabajo, el plan es pedir al dueño de casa, en un seguimiento sencillo, si quiere dejar una opinión honesta en Google.">These are empty placeholders. No names or quotes have been invented. After a job, the plan is to ask the homeowner, in a simple follow-up, if they will leave an honest Google review.</p>
+        </div>
+        <div class="reviews">
+          <article class="review">
+            <span class="tag" data-en="Placeholder review" data-es="Opinión de muestra">Placeholder review</span>
+            <p data-en="A real customer name and quote will be added only after the customer agrees in writing. No review text belongs here yet." data-es="Se agregará el nombre y la opinión de un cliente real solo cuando esa persona lo autorice por escrito. Todavía no hay texto de una opinión aquí.">A real customer name and quote will be added only after the customer agrees in writing. No review text belongs here yet.</p>
+          </article>
+          <article class="review">
+            <span class="tag" data-en="Placeholder review" data-es="Opinión de muestra">Placeholder review</span>
+            <p data-en="A real customer name and quote will be added only after the customer agrees in writing. No review text belongs here yet." data-es="Se agregará el nombre y la opinión de un cliente real solo cuando esa persona lo autorice por escrito. Todavía no hay texto de una opinión aquí.">A real customer name and quote will be added only after the customer agrees in writing. No review text belongs here yet.</p>
+          </article>
+          <article class="review">
+            <span class="tag" data-en="Placeholder review" data-es="Opinión de muestra">Placeholder review</span>
+            <p data-en="A real customer name and quote will be added only after the customer agrees in writing. No review text belongs here yet." data-es="Se agregará el nombre y la opinión de un cliente real solo cuando esa persona lo autorice por escrito. Todavía no hay texto de una opinión aquí.">A real customer name and quote will be added only after the customer agrees in writing. No review text belongs here yet.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="services">
+      <div class="wrap">
+        <div class="section-head">
+          <h3 data-en="Services" data-es="Servicios">Services</h3>
+          <p data-en="Service list is a starting draft. Exact offerings TO CONFIRM with the owner." data-es="Esta lista de servicios es un borrador inicial. La oferta exacta está POR CONFIRMAR con el dueño.">Service list is a starting draft. Exact offerings TO CONFIRM with the owner.</p>
+        </div>
+        <div class="cards">
+          <article class="card">
+            <div class="icon-ph" aria-hidden="true">⌂</div>
+            <h4 data-en="Roofing" data-es="Techos">Roofing</h4>
+            <p data-en="New roofs, replacements, and shingle work for homes in and around Princeton." data-es="Techos nuevos, reemplazos y trabajo de tejas para casas en Princeton y alrededores.">New roofs, replacements, and shingle work for homes in and around Princeton.</p>
+          </article>
+          <article class="card">
+            <div class="icon-ph" aria-hidden="true">⌒</div>
+            <h4 data-en="Gutters" data-es="Canaletas">Gutters</h4>
+            <p data-en="Gutter install, repair, and cleaning so water stays off the house and foundation." data-es="Instalación, reparación y limpieza de canaletas para que el agua no dañe la casa ni la cimentación.">Gutter install, repair, and cleaning so water stays off the house and foundation.</p>
+          </article>
+          <article class="card">
+            <div class="icon-ph" aria-hidden="true">⚙</div>
+            <h4 data-en="Repairs" data-es="Reparaciones">Repairs</h4>
+            <p data-en="Leak fixes, storm damage repairs, and the smaller jobs that keep a roof working." data-es="Reparación de goteras, daños por tormenta y los trabajos menores que mantienen el techo en buen estado.">Leak fixes, storm damage repairs, and the smaller jobs that keep a roof working.</p>
+          </article>
+          <article class="card">
+            <div class="icon-ph" aria-hidden="true">◎</div>
+            <h4 data-en="Inspections" data-es="Inspecciones">Inspections</h4>
+            <p data-en="A clear look at the roof and gutters, including after hail or high wind, with a simple written estimate." data-es="Una revisión clara del techo y las canaletas, incluso después de granizo o viento fuerte, con un estimado sencillo por escrito.">A clear look at the roof and gutters, including after hail or high wind, with a simple written estimate.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="work">
+      <div class="wrap">
+        <div class="section-head">
+          <h3 data-en="Before and after" data-es="Antes y después">Before and after</h3>
+          <p data-en="Photo boxes only. No sample job photos have been added. Real photos should come from the owner's work, with homeowner permission." data-es="Solo recuadros. No se han agregado fotos de trabajos. Las fotos reales deben ser del trabajo del dueño, con permiso del propietario.">Photo boxes only. No sample job photos have been added. Real photos should come from the owner's work, with homeowner permission.</p>
+        </div>
+        <div class="gallery">
+          <figure class="pair">
+            <div class="pair-grid">
+              <div class="ph-photo" data-en="Before photo placeholder" data-es="Foto de antes (marcador)">Before photo placeholder</div>
+              <div class="ph-photo after" data-en="After photo placeholder" data-es="Foto de después (marcador)">After photo placeholder</div>
+            </div>
+            <figcaption data-en="Job 1 photo pair. Location and details TO CONFIRM." data-es="Par de fotos del trabajo 1. Ubicación y detalles POR CONFIRMAR.">Job 1 photo pair. Location and details TO CONFIRM.</figcaption>
+          </figure>
+          <figure class="pair">
+            <div class="pair-grid">
+              <div class="ph-photo" data-en="Before photo placeholder" data-es="Foto de antes (marcador)">Before photo placeholder</div>
+              <div class="ph-photo after" data-en="After photo placeholder" data-es="Foto de después (marcador)">After photo placeholder</div>
+            </div>
+            <figcaption data-en="Job 2 photo pair. Location and details TO CONFIRM." data-es="Par de fotos del trabajo 2. Ubicación y detalles POR CONFIRMAR.">Job 2 photo pair. Location and details TO CONFIRM.</figcaption>
+          </figure>
+          <figure class="pair">
+            <div class="pair-grid">
+              <div class="ph-photo" data-en="Before photo placeholder" data-es="Foto de antes (marcador)">Before photo placeholder</div>
+              <div class="ph-photo after" data-en="After photo placeholder" data-es="Foto de después (marcador)">After photo placeholder</div>
+            </div>
+            <figcaption data-en="Job 3 photo pair. Location and details TO CONFIRM." data-es="Par de fotos del trabajo 3. Ubicación y detalles POR CONFIRMAR.">Job 3 photo pair. Location and details TO CONFIRM.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="areas">
+      <div class="wrap">
+        <div class="section-head">
+          <h3 data-en="Service area" data-es="Área de servicio">Service area</h3>
+          <p data-en="Princeton, TX is shown because that is the city on his Facebook profile. Nearby cities are a proposed list only, marked TO CONFIRM." data-es="Se muestra Princeton, TX porque esa es la ciudad en su perfil de Facebook. Las ciudades cercanas son solo una lista propuesta, marcada POR CONFIRMAR.">Princeton, TX is shown because that is the city on his Facebook profile. Nearby cities are a proposed list only, marked TO CONFIRM.</p>
+        </div>
+        <div class="areas">
+          <span class="chip">Princeton, TX</span>
+          <span class="chip confirm">Lowry Crossing TO CONFIRM</span>
+          <span class="chip confirm">McKinney TO CONFIRM</span>
+          <span class="chip confirm">Farmersville TO CONFIRM</span>
+          <span class="chip confirm">Melissa TO CONFIRM</span>
+          <span class="chip confirm">Anna TO CONFIRM</span>
+          <span class="chip confirm">New Hope TO CONFIRM</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="estimate">
+      <div class="wrap">
+        <div class="estimate">
+          <div class="section-head">
+            <h3 data-en="Request a free estimate" data-es="Pedir un estimado gratis">Request a free estimate</h3>
+            <p data-en="Call, or fill this out and we will follow up. This form is a sample. It does not send a message or save your information." data-es="Llame, o complete esto y le damos seguimiento. Este formulario es una muestra. No envía el mensaje ni guarda su información.">Call, or fill this out and we will follow up. This form is a sample. It does not send a message or save your information.</p>
+          </div>
+          <div class="actions" style="margin-bottom:16px;">
+            <a class="btn btn-call" href="#estimate">
+              <span data-en="Call now" data-es="Llamar ahora">Call now</span>
+              <span aria-hidden="true">·</span>
+              <span data-en="PHONE TO CONFIRM" data-es="TELÉFONO POR CONFIRMAR">PHONE TO CONFIRM</span>
+            </a>
+          </div>
+          <form id="estimate-form" action="#" method="post">
+            <label>
+              <span data-en="Name" data-es="Nombre">Name</span>
+              <input type="text" name="name" autocomplete="name">
+            </label>
+            <label>
+              <span data-en="Phone" data-es="Teléfono">Phone</span>
+              <input type="tel" name="phone" autocomplete="tel">
+            </label>
+            <label>
+              <span data-en="Email" data-es="Correo">Email</span>
+              <input type="email" name="email" autocomplete="email">
+            </label>
+            <label>
+              <span data-en="Address or neighborhood" data-es="Dirección o vecindario">Address or neighborhood</span>
+              <input type="text" name="address" autocomplete="street-address">
+            </label>
+            <label>
+              <span data-en="What do you need?" data-es="¿Qué necesita?">What do you need?</span>
+              <select name="service">
+                <option value="" data-en="Choose one" data-es="Elija una opción">Choose one</option>
+                <option value="roofing" data-en="Roofing" data-es="Techos">Roofing</option>
+                <option value="gutters" data-en="Gutters" data-es="Canaletas">Gutters</option>
+                <option value="repairs" data-en="Repairs" data-es="Reparaciones">Repairs</option>
+                <option value="inspections" data-en="Inspections" data-es="Inspecciones">Inspections</option>
+              </select>
+            </label>
+            <label>
+              <span data-en="Preferred language" data-es="Idioma preferido">Preferred language</span>
+              <select name="language">
+                <option value="en" data-en="English" data-es="Inglés">English</option>
+                <option value="es" data-en="Spanish" data-es="Español">Spanish</option>
+              </select>
+            </label>
+            <label class="full">
+              <span data-en="Tell us about the job" data-es="Cuéntenos sobre el trabajo">Tell us about the job</span>
+              <textarea name="message"></textarea>
+            </label>
+            <div class="full">
+              <button class="btn btn-call" type="submit" data-en="Send request (sample only)" data-es="Enviar solicitud (solo muestra)">Send request (sample only)</button>
+            </div>
+            <div class="form-note" id="form-note" data-en="This is a sample form. It did not send anything." data-es="Este es un formulario de muestra. No se envió nada."></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <p><strong>Alvarez Roofing and Gutters Solution</strong> <span class="name-flag" data-en="Business name TO CONFIRM" data-es="Nombre del negocio POR CONFIRMAR">Business name TO CONFIRM</span></p>
+      <p data-en="Princeton, Texas. Phone, logo, and photos are placeholders. This page is a sample for review only. It is not an official business site." data-es="Princeton, Texas. El teléfono, el logo y las fotos son marcadores de posición. Esta página es una muestra solo para revisión. No es un sitio oficial del negocio.">Princeton, Texas. Phone, logo, and photos are placeholders. This page is a sample for review only. It is not an official business site.</p>
+    </div>
+  </footer>
+
+  <div class="sticky-cta">
+    <a class="btn btn-call" href="#estimate">
+      <span data-en="Call now" data-es="Llamar ahora">Call now</span>
+      <span aria-hidden="true">·</span>
+      <span data-en="PHONE TO CONFIRM" data-es="TELÉFONO POR CONFIRMAR">PHONE TO CONFIRM</span>
+    </a>
+    <a class="btn btn-secondary" href="#estimate" data-en="Free estimate" data-es="Estimado gratis">Free estimate</a>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      document.documentElement.lang = lang;
+      document.querySelectorAll("[data-en]").forEach(function (el) {
+        var text = el.getAttribute("data-" + lang) || el.getAttribute("data-en");
+        if (el.tagName === "INPUT" || el.tagName === "TEXTAREA") return;
+        el.textContent = text;
+      });
+      document.getElementById("lang-en").setAttribute("aria-pressed", lang === "en" ? "true" : "false");
+      document.getElementById("lang-es").setAttribute("aria-pressed", lang === "es" ? "true" : "false");
+    }
+    document.getElementById("lang-en").addEventListener("click", function () { setLang("en"); });
+    document.getElementById("lang-es").addEventListener("click", function () { setLang("es"); });
+    document.getElementById("estimate-form").addEventListener("submit", function (e) {
+      e.preventDefault();
+      var note = document.getElementById("form-note");
+      var lang = document.documentElement.lang === "es" ? "es" : "en";
+      note.textContent = note.getAttribute("data-" + lang);
+      note.classList.add("show");
+    });
+    document.querySelectorAll('a[href="#estimate"]').forEach(function (el) {
+      el.addEventListener("click", function (e) { e.preventDefault(); });
+    });
+  </script>
+</body>
+</html>
